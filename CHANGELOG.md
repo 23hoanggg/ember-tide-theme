@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.1
+
+- **Terminal colors match the editor.** The 16 ANSI colors of every theme are now built from that theme's own syntax
+  colors (green = strings, yellow = types, blue = functions, magenta = keywords, cyan = properties, red = errors) with the
+  same even brightness as the code. Before, green and yellow were much brighter than the rest, and in Light the
+  "bright" colors were hard to read.
+- **Calmer bracket pairs and git colors.** Nested bracket colors and git/diff status colors use the same brightness band,
+  so yellow and green brackets no longer glare in Ember Tide and Neon, and red is a little clearer.
+- **Rust:** `usize`, `f64` and other numeric types are builtin-type colored again with VS Code 1.148's new Rust grammar.
+
 ## 1.4.0
 
 - **Eight themes in one extension.** Next to **Ember Tide** (night blue) there are now **Ember Tide Light** (warm paper),

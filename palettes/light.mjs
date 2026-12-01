@@ -98,32 +98,32 @@ export const syntax = {
 };
 
 // Màu ngoặc lồng nhau (6 cấp) và màu con trỏ cho người cộng tác
-export const accents = ["#0068A2", "#B03F96", "#946500", "#00807A", "#BD5516", "#4C8828"];
+export const accents = ["#0068A2", "#B03F96", "#946500", "#007C76", "#B64F0A", "#417C1A"];
 
 export const ansi = {
   black: "#2A313E", // màu chữ chính
-  red: "#BF2F4E",
-  green: "#3E7A1C",
-  yellow: "#966200",
-  blue: "#1D63B5",
-  magenta: "#8B43AA",
-  cyan: "#0F7C77",
+  red: "#B32245",
+  green: "#3C6D14",
+  yellow: "#865700",
+  blue: "#00649E",
+  magenta: "#8442AD",
+  cyan: "#006C6A",
   white: "#9C968C", // xám nhạt (trên nền sáng "white" gần như hoà vào nền)
   brightBlack: "#6D7685",
-  brightRed: "#D4405C",
-  brightGreen: "#4D8C2A",
-  brightYellow: "#A97500",
-  brightBlue: "#2E78CC",
-  brightMagenta: "#A057BF",
-  brightCyan: "#20918B",
+  brightRed: "#C53653",
+  brightGreen: "#497C25",
+  brightYellow: "#966516",
+  brightBlue: "#1973AE",
+  brightMagenta: "#9351BD",
+  brightCyan: "#177A78",
   brightWhite: "#B5AFA6",
   dimBlack: "#5A6272",
-  dimRed: "#CD7586",
-  dimGreen: "#7C9D63",
-  dimYellow: "#B6965A",
-  dimBlue: "#6C93C5",
-  dimMagenta: "#AC86C0",
-  dimCyan: "#67A6A1",
+  dimRed: "#D66473",
+  dimGreen: "#6A9452",
+  dimYellow: "#AA824C",
+  dimBlue: "#508EBF",
+  dimMagenta: "#A773CA",
+  dimCyan: "#519491",
   dimWhite: "#DAD3C7",
 };
 

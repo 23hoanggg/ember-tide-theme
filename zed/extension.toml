@@ -1,6 +1,6 @@
 id = "ember-tide-theme"
 name = "Ember Tide"
-version = "1.4.0"
+version = "1.4.1"
 schema_version = 1
 authors = ["Hoang"]
 description = "Warm–cool themes: Ember Tide (night blue), Light, Graphite and Neon, each with a No Italic version."

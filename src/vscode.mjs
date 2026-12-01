@@ -762,7 +762,7 @@ const tokenColors = [
 
   // --- Rust ---
   rule("Rust lifetime", ["entity.name.type.lifetime.rust", "punctuation.definition.lifetime.rust", "storage.modifier.lifetime.rust"], s.attribute, "italic"),
-  rule("Rust primitive", ["entity.name.type.primitive.rust", "entity.name.type.numeric.rust"], s.typeBuiltin),
+  rule("Rust primitive", ["entity.name.type.primitive.rust", "entity.name.type.numeric.rust", "storage.type.numeric.rust"], s.typeBuiltin), // VS Code ≥ 1.148: usize, f64 → storage.type.numeric.rust
 
   // --- Go ---
   rule("Go package", ["entity.name.type.package.go", "entity.name.import.go", "entity.name.package.go"], s.namespace),

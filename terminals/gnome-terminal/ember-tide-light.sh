@@ -12,5 +12,5 @@ gsettings set "$p" cursor-foreground-color '#FAF7F1'
 gsettings set "$p" highlight-colors-set true
 gsettings set "$p" highlight-background-color '#D6E6F7'
 gsettings set "$p" highlight-foreground-color '#141922'
-gsettings set "$p" palette "['#2A313E', '#BF2F4E', '#3E7A1C', '#966200', '#1D63B5', '#8B43AA', '#0F7C77', '#9C968C', '#6D7685', '#D4405C', '#4D8C2A', '#A97500', '#2E78CC', '#A057BF', '#20918B', '#B5AFA6']"
+gsettings set "$p" palette "['#2A313E', '#B32245', '#3C6D14', '#865700', '#00649E', '#8442AD', '#006C6A', '#9C968C', '#6D7685', '#C53653', '#497C25', '#966516', '#1973AE', '#9351BD', '#177A78', '#B5AFA6']"
 echo "✔ Đã áp Ember Tide Light cho profile GNOME Terminal mặc định"

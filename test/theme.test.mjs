@@ -20,9 +20,9 @@ const keysOf = (o) => Object.keys(o).sort();
 // 2026-11-25: chủ dự án chọn quay về đúng màu bản 1.0.0 (Marketplace, build từ commit 546aec5) — bỏ thay đổi màu của 1.1.0/1.2.0.
 // 1.4.0 = bảng màu 1.0.0 cân độ sáng APCA (2026-11-25) + sửa scope sau QA 1.0.0. Chỉ cập nhật khi CỐ Ý đổi màu.
 // Băm trên JSON đã chuẩn hoá chữ hoa hex, để đổi hoa/thường không làm test đỏ.
-const DARK_VSCODE_SHA256 = "616b735af68f122897c9007616a4cb3d5d54e7567182f8ea9e04a30b83a127a7";
+const DARK_VSCODE_SHA256 = "8299ab8f8481865885d03e0fd31dd710f7cdbf63afba23cbd723b3723e838622";
 // sha256 của khối "colors" (màu giao diện) bản Dark
-const DARK_VSCODE_COLORS_SHA256 = "873af8270b1c84adabd424a015560e13f4cb052c15897a94f0d68cfc8f55f4e2";
+const DARK_VSCODE_COLORS_SHA256 = "ef6a878d2c9a61da4e9045bb22ee4afcfb81929fd966003cc1e684ab1b8cd8cc";
 const norm = (o) => JSON.stringify(o).replace(/#[0-9a-fA-F]{6,8}/g, (m) => m.toUpperCase());
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 
@@ -222,7 +222,7 @@ test("Phiên bản khớp giữa package.json và zed/extension.toml", () => {
 });
 
 // Mã băm theme Zed Dark — đúng bản 1.0.0 (2026-11-25: quay về màu 1.0.0 theo chủ dự án)
-const DARK_ZED_SHA256 = "772587c829c8abc2614fee46f9ea536a65ad9dc58eee67a90fdaad58399633d7";
+const DARK_ZED_SHA256 = "49b3f5e7cabf635e62ec1bfd8018688703c119f1562cb7508efc9a00fdf0efd2";
 test("Zed: bản Dark giữ nguyên màu đã ghim", () => {
   assert.equal(sha(norm(zedTheme.themes[0])), DARK_ZED_SHA256, "theme Zed Dark đã thay đổi — nếu cố ý, cập nhật DARK_ZED_SHA256");
 });
@@ -284,4 +284,21 @@ test("Markdown preview: CSS tô code theo đúng từng theme phát hành, khôn
 test("git blame cuối dòng dùng màu xám trầm (VS Code + Zed), không dùng màu nhấn", () => {
   for (const { P, theme } of vscodeThemes) assert.equal(theme.colors["git.blame.editorDecorationForeground"], P.ui.fgDim);
   for (const t of zedTheme.themes) assert.notEqual(t.style.hint, variants.find((v) => v.name === t.name).ui.accent);
+});
+
+// Terminal đồng bộ với editor: mỗi màu ANSI cùng họ sắc với vai trò code tương ứng, độ sáng nằm trong dải đều
+test("Terminal: màu ANSI cùng sắc với màu code tương ứng và sáng đều nhau", async () => {
+  const { oklch } = await import("../scripts/lib/color.mjs");
+  const hueGap = (a, b) => { const d = Math.abs(oklch(a)[2] - oklch(b)[2]) % 360; return Math.min(d, 360 - d); };
+  for (const P of publicVariants.filter((v) => !v.noItalic)) {
+    const src = { red: P.ui.red, green: P.syntax.string, yellow: P.syntax.type, blue: P.syntax.func, magenta: P.syntax.keyword, cyan: P.syntax.property };
+    for (const [k, h] of Object.entries(src)) assert.ok(hueGap(P.ansi[k], h) < 12, `${P.name}: ANSI ${k} ${P.ansi[k]} lệch sắc so với ${h}`);
+    const L = (k) => oklch(P.ansi[k])[0];
+    const normal = Object.keys(src).map(L);
+    assert.ok(Math.max(...normal) - Math.min(...normal) < 0.06, `${P.name}: 6 màu ANSI thường sáng không đều`);
+    for (const k of Object.keys(src)) {
+      const B = "bright" + k[0].toUpperCase() + k.slice(1);
+      if (P.type === "dark") assert.ok(L(B) > L(k), `${P.name}: ${B} phải sáng hơn ${k}`);
+    }
+  }
 });

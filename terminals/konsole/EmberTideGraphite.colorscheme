@@ -22,40 +22,40 @@ Color=81,80,88
 Color=128,127,136
 
 [Color1]
-Color=247,134,161
+Color=255,150,181
 
 [Color1Intense]
-Color=246,163,182
+Color=255,177,202
 
 [Color2]
-Color=173,213,133
+Color=149,194,123
 
 [Color2Intense]
-Color=196,228,167
+Color=170,210,149
 
 [Color3]
-Color=228,186,123
+Color=212,177,95
 
 [Color3Intense]
-Color=250,215,165
+Color=226,195,128
 
 [Color4]
-Color=104,174,227
+Color=102,189,245
 
 [Color4Intense]
-Color=126,198,245
+Color=135,206,254
 
 [Color5]
-Color=212,164,240
+Color=211,160,254
 
 [Color5Intense]
-Color=224,187,248
+Color=226,182,255
 
 [Color6]
-Color=131,205,199
+Color=111,196,185
 
 [Color6Intense]
-Color=172,224,219
+Color=141,211,203
 
 [Color7]
 Color=207,206,212

@@ -98,9 +98,9 @@ body[data-vscode-theme-name="Ember Tide"] .hljs-emphasis { font-style: italic; }
 body[data-vscode-theme-id="Ember Tide"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide"] .hljs-strong { color: #FF9F5E; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide"] .hljs-addition { color: #A9D77B; }
+body[data-vscode-theme-name="Ember Tide"] .hljs-addition { color: #A2D074; }
 body[data-vscode-theme-id="Ember Tide"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide"] .hljs-deletion { color: #FF7F9F; }
+body[data-vscode-theme-name="Ember Tide"] .hljs-deletion { color: #FF86A6; }
 
 /* Ember Tide No Italic */
 body[data-vscode-theme-id="Ember Tide No Italic"] .hljs-keyword,
@@ -200,9 +200,9 @@ body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-emphasis { font-style:
 body[data-vscode-theme-id="Ember Tide No Italic"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-strong { color: #FF9F5E; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide No Italic"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-addition { color: #A9D77B; }
+body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-addition { color: #A2D074; }
 body[data-vscode-theme-id="Ember Tide No Italic"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-deletion { color: #FF7F9F; }
+body[data-vscode-theme-name="Ember Tide No Italic"] .hljs-deletion { color: #FF86A6; }
 
 /* Ember Tide Light */
 body[data-vscode-theme-id="Ember Tide Light"] .hljs-keyword,
@@ -506,9 +506,9 @@ body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-emphasis { font-style: 
 body[data-vscode-theme-id="Ember Tide Graphite"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-strong { color: #F39D64; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide Graphite"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-addition { color: #A9D77B; }
+body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-addition { color: #A2D074; }
 body[data-vscode-theme-id="Ember Tide Graphite"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-deletion { color: #FF7F9F; }
+body[data-vscode-theme-name="Ember Tide Graphite"] .hljs-deletion { color: #FF86A5; }
 
 /* Ember Tide Graphite No Italic */
 body[data-vscode-theme-id="Ember Tide Graphite No Italic"] .hljs-keyword,
@@ -608,9 +608,9 @@ body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-emphasis { fo
 body[data-vscode-theme-id="Ember Tide Graphite No Italic"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-strong { color: #F39D64; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide Graphite No Italic"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-addition { color: #A9D77B; }
+body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-addition { color: #A2D074; }
 body[data-vscode-theme-id="Ember Tide Graphite No Italic"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-deletion { color: #FF7F9F; }
+body[data-vscode-theme-name="Ember Tide Graphite No Italic"] .hljs-deletion { color: #FF86A5; }
 
 /* Ember Tide Neon */
 body[data-vscode-theme-id="Ember Tide Neon"] .hljs-keyword,
@@ -710,9 +710,9 @@ body[data-vscode-theme-name="Ember Tide Neon"] .hljs-emphasis { font-style: ital
 body[data-vscode-theme-id="Ember Tide Neon"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide Neon"] .hljs-strong { color: #FF904C; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide Neon"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide Neon"] .hljs-addition { color: #98E36B; }
+body[data-vscode-theme-name="Ember Tide Neon"] .hljs-addition { color: #88D25B; }
 body[data-vscode-theme-id="Ember Tide Neon"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide Neon"] .hljs-deletion { color: #FE6C8F; }
+body[data-vscode-theme-name="Ember Tide Neon"] .hljs-deletion { color: #FF83A4; }
 
 /* Ember Tide Neon No Italic */
 body[data-vscode-theme-id="Ember Tide Neon No Italic"] .hljs-keyword,
@@ -812,6 +812,6 @@ body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-emphasis { font-s
 body[data-vscode-theme-id="Ember Tide Neon No Italic"] .hljs-strong,
 body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-strong { color: #FF904C; font-weight: normal; }
 body[data-vscode-theme-id="Ember Tide Neon No Italic"] .hljs-addition,
-body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-addition { color: #98E36B; }
+body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-addition { color: #88D25B; }
 body[data-vscode-theme-id="Ember Tide Neon No Italic"] .hljs-deletion,
-body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-deletion { color: #FE6C8F; }
+body[data-vscode-theme-name="Ember Tide Neon No Italic"] .hljs-deletion { color: #FF83A4; }

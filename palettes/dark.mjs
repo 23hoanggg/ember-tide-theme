@@ -47,9 +47,9 @@ export const ui = {
   glow: "#70C7FF2E", // nền sáng mờ khi hover nút X / icon button
 
   // Trạng thái
-  green: "#A9D77B",
+  green: "#A2D074",
   yellow: "#E8B96F",
-  red: "#FF7F9F",
+  red: "#FF86A6",
   coral: "#E99A82",
   ignored: "#69778D",
   bgGreen: "#1F2A1E",
@@ -85,32 +85,32 @@ export const syntax = {
 };
 
 // Màu ngoặc lồng nhau (6 cấp) và màu con trỏ cho người cộng tác
-export const accents = ["#70C7FF", "#FF9DDE", "#FFD270", "#79CFC8", "#FF9E64", "#B6E3A1"];
+export const accents = ["#70C7FF", "#FF9DDE", "#E8BC59", "#79CFC8", "#FF9E64", "#A2CE8D"];
 
 export const ansi = {
   black: "#465166", // đủ thấy trên nền tối (prompt/log hay in chữ màu black)
-  red: "#FF7F9F",
-  green: "#A9D77B",
-  yellow: "#E8B96F",
-  blue: "#5CAFEB",
-  magenta: "#D7A0F7",
-  cyan: "#79CFC8",
+  red: "#FF96B5",
+  green: "#91C474",
+  yellow: "#D6B15D",
+  blue: "#67BEF6",
+  magenta: "#D79FFF",
+  cyan: "#63C5BB",
   white: "#C5D0E0",
   brightBlack: "#748197",
-  brightRed: "#FF9DB4",
-  brightGreen: "#C0E69E",
-  brightYellow: "#FFD69A",
-  brightBlue: "#70C7FF",
-  brightMagenta: "#E3B8FF",
-  brightCyan: "#A4E2DC",
+  brightRed: "#FFB1CA",
+  brightGreen: "#A8D390",
+  brightYellow: "#E3C47E",
+  brightBlue: "#87CFFE",
+  brightMagenta: "#E4B6FF",
+  brightCyan: "#85D6CC",
   brightWhite: "#F0F4FA",
   dimBlack: "#384254",
-  dimRed: "#B85A72",
-  dimGreen: "#7A9C59",
-  dimYellow: "#A88650",
-  dimBlue: "#427EAA",
-  dimMagenta: "#9B73B3",
-  dimCyan: "#57958F",
+  dimRed: "#CD6B83",
+  dimGreen: "#6E9458",
+  dimYellow: "#A28747",
+  dimBlue: "#4F91BB",
+  dimMagenta: "#A279C5",
+  dimCyan: "#4C978E",
   dimWhite: "#8E97A6",
 };
 

@@ -2,7 +2,7 @@
   "name": "ember-tide-theme",
   "displayName": "Ember Tide",
   "description": "Warm–cool color themes: Ember Tide (night blue), Light (warm paper), Graphite (neutral gray) and Neon, each with a No Italic version. Also for Zed and terminals.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "publisher": "whythohh",
   "author": {
     "name": "Hoang"

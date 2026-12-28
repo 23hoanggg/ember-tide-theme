@@ -1,0 +1,23 @@
+{
+  "name": "Ember Tide Graphite V2",
+  "background": "#1C1B22",
+  "foreground": "#DBDCE2",
+  "cursorColor": "#5CC6F5",
+  "selectionBackground": "#354254",
+  "black": "#515058",
+  "red": "#FF96B5",
+  "green": "#95C27B",
+  "yellow": "#D4B15F",
+  "blue": "#66BDF5",
+  "purple": "#D3A0FE",
+  "cyan": "#6FC4B9",
+  "white": "#CFCED4",
+  "brightBlack": "#807F88",
+  "brightRed": "#FFB1CA",
+  "brightGreen": "#AAD295",
+  "brightYellow": "#E2C380",
+  "brightBlue": "#87CEFE",
+  "brightPurple": "#E2B6FF",
+  "brightCyan": "#8DD3CB",
+  "brightWhite": "#EAE9EE"
+}

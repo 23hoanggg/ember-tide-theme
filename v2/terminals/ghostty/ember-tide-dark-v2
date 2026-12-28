@@ -1,0 +1,23 @@
+# Ember Tide V2 — sinh tự động từ palette.mjs, đừng sửa tay
+background = #171D28
+foreground = #DCE3EE
+cursor-color = #5BCEFF
+cursor-text = #171D28
+selection-background = #2A4263
+selection-foreground = #F0F4FA
+palette = 0=#465166
+palette = 1=#FF96B5
+palette = 2=#91C474
+palette = 3=#D6B15D
+palette = 4=#67BEF6
+palette = 5=#D79FFF
+palette = 6=#63C5BB
+palette = 7=#C5D0E0
+palette = 8=#748197
+palette = 9=#FFB1CA
+palette = 10=#A8D390
+palette = 11=#E3C47E
+palette = 12=#87CFFE
+palette = 13=#E4B6FF
+palette = 14=#85D6CC
+palette = 15=#F0F4FA

@@ -1,0 +1,12 @@
+palettes/**
+zed/**
+terminals/**
+extras/**
+previews/**
+images/preview-*.png
+*.mjs
+*.py
+*.vsix
+PUBLISHING.md
+.gitignore
+node_modules/**

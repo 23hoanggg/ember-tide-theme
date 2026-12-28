@@ -1,0 +1,14 @@
+# Ember Tide Neon V2 — sinh tự động từ palette.mjs, đừng sửa tay
+[colors]
+background = "#0C0F23"
+foreground = "#DEE5F6"
+cursor_bg = "#3CCBFF"
+cursor_fg = "#0C0F23"
+cursor_border = "#3CCBFF"
+selection_bg = "#1C3872"
+selection_fg = "#F2F5FE"
+ansi = ["#424B6B", "#FF92B3", "#70C746", "#E0AB00", "#35BEFF", "#ED90FF", "#00C8B6", "#CAD0E5"]
+brights = ["#757F9F", "#FFAEC7", "#8ED86E", "#ECBE4E", "#69D0FF", "#F8A9FF", "#51D9C9", "#F2F5FE"]
+
+[metadata]
+name = "Ember Tide Neon V2"

@@ -1,0 +1,14 @@
+# Ember Tide Graphite V2 — sinh tự động từ palette.mjs, đừng sửa tay
+[colors]
+background = "#1C1B22"
+foreground = "#DBDCE2"
+cursor_bg = "#5CC6F5"
+cursor_fg = "#1C1B22"
+cursor_border = "#5CC6F5"
+selection_bg = "#354254"
+selection_fg = "#EAE9EE"
+ansi = ["#515058", "#FF96B5", "#95C27B", "#D4B15F", "#66BDF5", "#D3A0FE", "#6FC4B9", "#CFCED4"]
+brights = ["#807F88", "#FFB1CA", "#AAD295", "#E2C380", "#87CEFE", "#E2B6FF", "#8DD3CB", "#EAE9EE"]
+
+[metadata]
+name = "Ember Tide Graphite V2"

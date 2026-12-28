@@ -1,0 +1,32 @@
+# Ember Tide Graphite V2 — sinh tự động từ palette.mjs, đừng sửa tay
+[colors.primary]
+background = "#1C1B22"
+foreground = "#DBDCE2"
+
+[colors.cursor]
+cursor = "#5CC6F5"
+text = "#1C1B22"
+
+[colors.selection]
+background = "#354254"
+text = "#EAE9EE"
+
+[colors.normal]
+black = "#515058"
+red = "#FF96B5"
+green = "#95C27B"
+yellow = "#D4B15F"
+blue = "#66BDF5"
+magenta = "#D3A0FE"
+cyan = "#6FC4B9"
+white = "#CFCED4"
+
+[colors.bright]
+black = "#807F88"
+red = "#FFB1CA"
+green = "#AAD295"
+yellow = "#E2C380"
+blue = "#87CEFE"
+magenta = "#E2B6FF"
+cyan = "#8DD3CB"
+white = "#EAE9EE"

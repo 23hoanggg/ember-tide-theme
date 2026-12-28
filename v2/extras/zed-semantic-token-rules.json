@@ -1,0 +1,73 @@
+[
+  {
+    "token_type": "decorator",
+    "foreground_color": "#63C3AE",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "function",
+    "token_modifiers": [
+      "decorator"
+    ],
+    "foreground_color": "#63C3AE",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "method",
+    "token_modifiers": [
+      "decorator"
+    ],
+    "foreground_color": "#63C3AE",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "namespace",
+    "foreground_color": "#C2A05B"
+  },
+  {
+    "token_type": "parameter",
+    "token_modifiers": [
+      "readonly"
+    ],
+    "foreground_color": "#62C9BE",
+    "font_style": "normal"
+  },
+  {
+    "token_type": "parameter",
+    "foreground_color": "#FA8688",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "typeParameter",
+    "foreground_color": "#FED26E",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "variable",
+    "token_modifiers": [
+      "defaultLibrary"
+    ],
+    "foreground_color": "#A98FF6",
+    "font_style": "italic"
+  },
+  {
+    "token_type": "variable",
+    "foreground_color": "#A9C7FF"
+  },
+  {
+    "token_type": "property",
+    "foreground_color": "#62C9BE"
+  },
+  {
+    "token_type": "field",
+    "foreground_color": "#62C9BE"
+  },
+  {
+    "token_type": "function",
+    "foreground_color": "#5BCEFF"
+  },
+  {
+    "token_type": "method",
+    "foreground_color": "#5BCEFF"
+  }
+]

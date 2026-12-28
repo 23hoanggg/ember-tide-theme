@@ -1,0 +1,23 @@
+{
+  "name": "Ember Tide V2",
+  "background": "#171D28",
+  "foreground": "#DCE3EE",
+  "cursorColor": "#5BCEFF",
+  "selectionBackground": "#2A4263",
+  "black": "#465166",
+  "red": "#FF96B5",
+  "green": "#91C474",
+  "yellow": "#D6B15D",
+  "blue": "#67BEF6",
+  "purple": "#D79FFF",
+  "cyan": "#63C5BB",
+  "white": "#C5D0E0",
+  "brightBlack": "#748197",
+  "brightRed": "#FFB1CA",
+  "brightGreen": "#A8D390",
+  "brightYellow": "#E3C47E",
+  "brightBlue": "#87CFFE",
+  "brightPurple": "#E4B6FF",
+  "brightCyan": "#85D6CC",
+  "brightWhite": "#F0F4FA"
+}

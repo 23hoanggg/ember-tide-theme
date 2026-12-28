@@ -1,0 +1,7 @@
+id = "ember-tide-v2-theme"
+name = "Ember Tide V2"
+version = "2.0.0"
+schema_version = 1
+authors = ["Hoang"]
+description = "Ember Tide V2: warm–cool themes with Dark Modern–inspired 3D luminance depth and a focused 8-hue palette (Dark, Light, Graphite, Neon + No Italic)."
+repository = "https://github.com/23hoanggg/ember-tide-theme"

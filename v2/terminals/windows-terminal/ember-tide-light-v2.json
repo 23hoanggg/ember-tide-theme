@@ -1,0 +1,23 @@
+{
+  "name": "Ember Tide Light V2",
+  "background": "#FAF7F1",
+  "foreground": "#242A34",
+  "cursorColor": "#00689E",
+  "selectionBackground": "#D6E6F7",
+  "black": "#2A313E",
+  "red": "#B32245",
+  "green": "#3C6D14",
+  "yellow": "#865700",
+  "blue": "#00649E",
+  "purple": "#8442AD",
+  "cyan": "#006C6A",
+  "white": "#9C968C",
+  "brightBlack": "#6D7685",
+  "brightRed": "#C53653",
+  "brightGreen": "#497C25",
+  "brightYellow": "#966516",
+  "brightBlue": "#1973AE",
+  "brightPurple": "#9351BD",
+  "brightCyan": "#177A78",
+  "brightWhite": "#B5AFA6"
+}

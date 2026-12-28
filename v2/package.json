@@ -1,0 +1,104 @@
+{
+  "name": "ember-tide-v2",
+  "displayName": "Ember Tide V2",
+  "description": "Warm–cool color themes with Dark Modern–inspired 3D luminance depth and a focused 8-hue palette (periwinkle-ice variables, sky-blue functions, warm gold/orange/coral Ember accents). Includes Dark, Light, Graphite, Neon and No Italic variants for VS Code, Zed and terminals.",
+  "version": "2.0.0",
+  "publisher": "whythohh",
+  "author": {
+    "name": "Hoang"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/23hoanggg/ember-tide-theme",
+    "directory": "v2"
+  },
+  "bugs": {
+    "url": "https://github.com/23hoanggg/ember-tide-theme/issues"
+  },
+  "homepage": "https://github.com/23hoanggg/ember-tide-theme/tree/main/v2#readme",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "ember tide",
+    "ember tide v2",
+    "warm",
+    "dark modern",
+    "high depth",
+    "zed",
+    "dark theme",
+    "light theme",
+    "no italic",
+    "graphite",
+    "neon"
+  ],
+  "galleryBanner": {
+    "color": "#111721",
+    "theme": "dark"
+  },
+  "pricing": "Free",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ember Tide V2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-v2-color-theme.json"
+      },
+      {
+        "label": "Ember Tide V2 No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-v2-noitalic-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Light V2",
+        "uiTheme": "vs",
+        "path": "./themes/ember-tide-light-v2-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Light V2 No Italic",
+        "uiTheme": "vs",
+        "path": "./themes/ember-tide-light-v2-noitalic-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Graphite V2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-graphite-v2-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Graphite V2 No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-graphite-v2-noitalic-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Neon V2",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-neon-v2-color-theme.json"
+      },
+      {
+        "label": "Ember Tide Neon V2 No Italic",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-tide-neon-v2-noitalic-color-theme.json"
+      }
+    ],
+    "markdown.previewStyles": [
+      "./themes/markdown-preview.css"
+    ]
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "previews": "node previews.mjs",
+    "report": "node report.mjs",
+    "check": "node check-release.mjs",
+    "package": "node build.mjs && npx --yes @vscode/vsce package --no-dependencies --out ../dist/ember-tide-v2-2.0.0.vsix",
+    "publish:vscode": "node report.mjs && node check-release.mjs && npx --yes @vscode/vsce publish --no-dependencies",
+    "publish:ovsx": "node report.mjs && node check-release.mjs && npx --yes ovsx publish --no-dependencies",
+    "install:all": "node install.mjs"
+  }
+}

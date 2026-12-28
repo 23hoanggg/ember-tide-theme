@@ -1,0 +1,23 @@
+# Ember Tide Neon V2 — sinh tự động từ palette.mjs, đừng sửa tay
+background = #0C0F23
+foreground = #DEE5F6
+cursor-color = #3CCBFF
+cursor-text = #0C0F23
+selection-background = #1C3872
+selection-foreground = #F2F5FE
+palette = 0=#424B6B
+palette = 1=#FF92B3
+palette = 2=#70C746
+palette = 3=#E0AB00
+palette = 4=#35BEFF
+palette = 5=#ED90FF
+palette = 6=#00C8B6
+palette = 7=#CAD0E5
+palette = 8=#757F9F
+palette = 9=#FFAEC7
+palette = 10=#8ED86E
+palette = 11=#ECBE4E
+palette = 12=#69D0FF
+palette = 13=#F8A9FF
+palette = 14=#51D9C9
+palette = 15=#F2F5FE
